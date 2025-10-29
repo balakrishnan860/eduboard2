@@ -1,0 +1,100 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EduBoard — Student Progress Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <nav class="sidebar">
+      <div class="brand">
+        <div class="logo">EB</div>
+        <div>
+          <h1>EduBoard</h1>
+          <p>Student Portal</p>
+        </div>
+      </div>
+
+      <div class="nav-list">
+        <a class="nav-item active" href="#"><i class="fa-solid fa-gauge-high"></i><span>Dashboard</span></a>
+        <a class="nav-item" href="#"><i class="fa-solid fa-book-open"></i><span>Subjects</span></a>
+        <a class="nav-item" href="#"><i class="fa-solid fa-calendar-check"></i><span>Attendance</span></a>
+        <a class="nav-item" href="#"><i class="fa-solid fa-user"></i><span>Profile</span></a>
+        <a class="nav-item" href="#"><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+      </div>
+
+      <div class="profile-quick">
+        <div class="avatar">BK</div>
+        <div>
+          <strong>Bala Krishnan</strong>
+          <p class="small">Theni, TN</p>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <header class="topbar">
+        <div class="left">
+          <button class="icon-btn"><i class="fa-solid fa-bars"></i></button>
+          <div class="welcome-text">
+            <p>Welcome back,</p>
+            <h2>Bala Krishnan</h2>
+          </div>
+        </div>
+        <div class="right">
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search here..." />
+          </div>
+          <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+          <button class="icon-btn"><i class="fa-solid fa-gear"></i></button>
+        </div>
+      </header>
+
+      <section class="stats">
+        <div class="card gradient"><h3>GPA</h3><p class="value">8.6</p></div>
+        <div class="card gradient2"><h3>Attendance</h3><p class="value">92%</p></div>
+        <div class="card gradient3"><h3>Assignments Due</h3><p class="value">3</p></div>
+        <div class="card gradient4"><h3>Total Credits</h3><p class="value">18</p></div>
+      </section>
+
+      <section class="content">
+        <div class="card">
+          <h3>Course Progress</h3>
+          <div class="progress-item"><span>Mini Project</span><div class="progress-bar"><div class="fill" style="width:78%"></div></div></div>
+          <div class="progress-item"><span>Signals & Systems</span><div class="progress-bar"><div class="fill" style="width:62%"></div></div></div>
+          <div class="progress-item"><span>Programming in Python</span><div class="progress-bar"><div class="fill" style="width:89%"></div></div></div>
+        </div>
+
+        <aside class="card deadlines">
+          <h3>Upcoming Deadlines</h3>
+          <div class="deadline"><div class="date">27 Oct</div><div><strong>Electrical Mini Project</strong><p>Submit by 11:59 PM</p></div></div>
+          <div class="deadline"><div class="date">30 Oct</div><div><strong>Python Assignment 4</strong><p>Data Structures — 20 marks</p></div></div>
+          <div class="deadline"><div class="date">02 Nov</div><div><strong>Power Electronics Lab</strong><p>Report + Simulation</p></div></div>
+        </aside>
+      </section>
+
+      <section class="profile card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600" alt="Student avatar" />
+        <div class="info">
+          <h2>Bala Krishnan</h2>
+          <p>EEE000001</p>
+          <ul>
+            <li><strong>Email:</strong> rbk2072002@example.com</li>
+            <li><strong>College:</strong> Loyola Institute of technology,Chennai</li>
+            <li><strong>Department:</strong> Electrical & Electronics Engineering</li>
+            <li><strong>Phone:</strong> +91 86xxxxxxx</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2025 EduBoard | Built with HTML & CSS</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
